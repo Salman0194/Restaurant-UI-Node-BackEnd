@@ -31,7 +31,6 @@ app.listen(PORT, () => {
 });
 
 const menuItemRoutes = require("./routes/menuItemroutes");
-
 app.use("/api/menu", menuItemRoutes);
 
 const categoryRoutes = require("./routes/categoryRoutes");

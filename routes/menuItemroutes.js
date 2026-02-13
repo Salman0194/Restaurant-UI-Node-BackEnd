@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const menuController = require("../controllers/menuController");
+const menuController = require("../controllers/MenuController");
 const upload = require("../middlewares/upload"); // ✅ IMPORTANT
 
 // CREATE (image saved as menu_id)
